@@ -1,0 +1,167 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cybersecurity Portfolio</title>
+
+<style>
+body{
+    margin:0;
+    font-family:monospace;
+    background:#0a0a0a;
+    color:#00ff9c;
+}
+
+header{
+    text-align:center;
+    padding:40px;
+    background:black;
+    border-bottom:2px solid #00ff9c;
+}
+
+h1{
+    font-size:40px;
+}
+
+nav{
+    text-align:center;
+    background:#111;
+    padding:10px;
+}
+
+nav a{
+    color:#00ff9c;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:white;
+}
+
+section{
+    padding:50px;
+    max-width:900px;
+    margin:auto;
+}
+
+.card{
+    background:#111;
+    padding:20px;
+    margin:15px 0;
+    border-left:4px solid #00ff9c;
+}
+
+button{
+    background:#00ff9c;
+    border:none;
+    padding:10px 20px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:black;
+    border-top:2px solid #00ff9c;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Akhil Dogra</h1>
+<p id="typing"></p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<h2>About Me</h2>
+<div class="card">
+<p>
+Cybersecurity enthusiast passionate about ethical hacking,
+network security, and vulnerability analysis.
+Currently learning penetration testing, Wireshark,
+Linux security, and web vulnerabilities.
+</p>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="card">Network Analysis</div>
+<div class="card">Wireshark</div>
+<div class="card">Linux Security</div>
+<div class="card">Ethical Hacking Basics</div>
+<div class="card">HTML / JavaScript</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="card">
+<h3>Packet Analysis</h3>
+<p>Analyzed network packets using Wireshark to detect suspicious traffic.</p>
+</div>
+
+<div class="card">
+<h3>Port Scanner</h3>
+<p>Simple port scanning tool built for learning network security.</p>
+</div>
+
+<div class="card">
+<h3>Security Blog</h3>
+<p>Articles about vulnerabilities, hacking tools, and security practices.</p>
+</div>
+
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="card">
+<p>Email: akhil@example.com</p>
+<p>GitHub: github.com/Akhil-0277</p>
+<button onclick="showMsg()">Send Message</button>
+<p id="msg"></p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Cybersecurity Portfolio</p>
+</footer>
+
+<script>
+
+let text = "Cybersecurity Student | Ethical Hacking Learner | Network Security";
+let i = 0;
+
+function typing(){
+    if(i < text.length){
+        document.getElementById("typing").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typing,50);
+    }
+}
+
+typing();
+
+function showMsg(){
+    document.getElementById("msg").innerHTML="Message feature coming soon!";
+}
+
+</script>
+
+</body>
+</html>
+```
